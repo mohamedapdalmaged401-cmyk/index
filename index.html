@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="وَرق الصناعة - رائدون في تصنيع وتوريد ورق الكرافت والكرتون والورق المعاد تدويره بجودة عالمية.">
+    <title>وَرق الصناعة | Industrial Paper</title>
+    
+    <!-- Google Fonts Arabic + Latin -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;800&family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-item" data-i18n="nav_home">الرئيسية</a></li>
+                <li><a href="#products" class="nav-item" data-i18n="nav_products">منتجاتنا</a></li>
+                <li><a href="#features" class="nav-item" data-i18n="nav_features">مميزاتنا</a></li>
+                <li><a href="#process" class="nav-item" data-i18n="nav_process">عملية الإنتاج</a></li>
+                <li><a href="#stats" class="nav-item" data-i18n="nav_stats">أرقامنا</a></li>
+                <li><a href="#about" class="nav-item" data-i18n="nav_about">عن الشركة</a></li>
+                <li><a href="#contact" class="nav-item" data-i18n="nav_contact">تواصل معنا</a></li>
+                <li><a href="#admin" class="nav-item" data-i18n="nav_admin">الإدارة</a></li>
+            </ul>
+            <div class="nav-right">
+                <button id="langToggle" class="lang-btn" aria-label="Switch language">
+                    <i class="fa-solid fa-globe"></i>
+                    <span id="langLabel">EN</span>
+                </button>
+                <a href="#home" class="logo">
+                    <i class="fa-solid fa-industry"></i>
+                    <span data-i18n="logo_text">وَرق الصناعة</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-pattern"></div>
+        <img class="hero-bg-img" src="https://images.unsplash.com/photo-1568992687947-868a62a9f521?w=1600&auto=format&fit=crop&q=80" alt="Industrial Paper Factory">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="hero-badge" data-i18n="hero_badge">🌿 مصنع معتمد بيئياً منذ 2001</div>
+            <h1 data-i18n="hero_title">رواد صناعة <span class="accent-text" data-i18n="hero_title_accent">الورق</span> في المنطقة</h1>
+            <p data-i18n="hero_desc">نقدم حلول ورقية صناعية متكاملة من ورق الكرافت والكرتون والورق المعاد تدويره، بجودة تلبي أعلى المعايير الدولية.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary" data-i18n="hero_btn1">استعرض منتجاتنا</a>
+                <a href="#contact" class="btn btn-outline" data-i18n="hero_btn2">اطلب عرض سعر</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="stat-num" data-i18n="hero_stat1_num">+٢٠</span>
+                    <span class="stat-label" data-i18n="hero_stat1_label">سنة خبرة</span>
+                </div>
+                <div class="hero-divider"></div>
+                <div class="hero-stat">
+                    <span class="stat-num" data-i18n="hero_stat2_num">+٥٠٠</span>
+                    <span class="stat-label" data-i18n="hero_stat2_label">عميل موثوق</span>
+                </div>
+                <div class="hero-divider"></div>
+                <div class="hero-stat">
+                    <span class="stat-num" data-i18n="hero_stat3_num">٣٠+</span>
+                    <span class="stat-label" data-i18n="hero_stat3_label">دولة نصدر إليها</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="section-tag" data-i18n="prod_tag">منتجاتنا</span>
+                <h2 data-i18n="prod_title">تشكيلة شاملة من الحلول الورقية</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle" data-i18n="prod_subtitle">نوفر طيفاً واسعاً من منتجات الورق الصناعي لتلبية احتياجات كل قطاع</p>
+            </div>
+            
+            <!-- Filters -->
+            <div class="filters" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all"><i class="fa-solid fa-border-all"></i> <span data-i18n="filter_all">الكل</span></button>
+                <button class="filter-btn" data-filter="kraft"><i class="fa-solid fa-box-open"></i> <span data-i18n="filter_kraft">كرافت</span></button>
+                <button class="filter-btn" data-filter="packaging"><i class="fa-solid fa-layer-group"></i> <span data-i18n="filter_packaging">تغليف</span></button>
+                <button class="filter-btn" data-filter="recycled"><i class="fa-solid fa-leaf"></i> <span data-i18n="filter_recycled">معاد تدويره</span></button>
+                <button class="filter-btn" data-filter="specialty"><i class="fa-solid fa-star"></i> <span data-i18n="filter_specialty">خاص</span></button>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid">
+                
+                <div class="product-card" data-category="kraft" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&auto=format&fit=crop&q=80" alt="Kraft Paper Rolls">
+                        <div class="card-badge" data-i18n="badge_bestseller">الأكثر طلباً</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-box-open"></i></div>
+                        <h3 data-i18n="p1_name">لفات ورق الكرافت</h3>
+                        <p data-i18n="p1_desc">ورق كرافت عالي المقاومة مثالي للتعبئة الصناعية الثقيلة. متوفر بأوزان وعروض متعددة.</p>
+                        <div class="card-specs">
+                            <span><i class="fa-solid fa-weight-hanging"></i> <span data-i18n="p1_spec1">70-150 جم/م²</span></span>
+                            <span><i class="fa-solid fa-ruler-horizontal"></i> <span data-i18n="p1_spec2">60-200 سم</span></span>
+                        </div>
+                        <button class="btn btn-secondary quote-btn" data-i18n="btn_quote">طلب سعر</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="packaging" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1577705998148-6da4f3963bc8?w=600&auto=format&fit=crop&q=80" alt="Corrugated Cardboard Sheets">
+                        <div class="card-badge badge-blue" data-i18n="badge_stock">مخزون دائم</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3 data-i18n="p2_name">صفائح الكرتون المضلع</h3>
+                        <p data-i18n="p2_desc">كرتون مضلع وعادي بمتانة عالية للتغليف الوقائي وتصنيع الصناديق والعبوات.</p>
+                        <div class="card-specs">
+                            <span><i class="fa-solid fa-compress-arrows-alt"></i> <span data-i18n="p2_spec1">طبقة واحدة وثلاثية</span></span>
+                            <span><i class="fa-solid fa-check-circle"></i> <span data-i18n="p2_spec2">ISO 9001</span></span>
+                        </div>
+                        <button class="btn btn-secondary quote-btn" data-i18n="btn_quote">طلب سعر</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="packaging" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?w=600&auto=format&fit=crop&q=80" alt="Wrapping & Tissue Paper">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-gift"></i></div>
+                        <h3 data-i18n="p3_name">ورق التغليف والحشو</h3>
+                        <p data-i18n="p3_desc">حلول تغليف مرنة للحفاظ على المنتجات أثناء الشحن، متوفرة بألوان وطبعات مخصصة.</p>
+                        <div class="card-specs">
+                            <span><i class="fa-solid fa-palette"></i> <span data-i18n="p3_spec1">طباعة مخصصة</span></span>
+                            <span><i class="fa-solid fa-shield-alt"></i> <span data-i18n="p3_spec2">مقاوم للرطوبة</span></span>
+                        </div>
+                        <button class="btn btn-secondary quote-btn" data-i18n="btn_quote">طلب سعر</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="recycled" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=600&auto=format&fit=crop&q=80" alt="Recycled Paper">
+                        <div class="card-badge badge-green" data-i18n="badge_eco">صديق للبيئة</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-leaf"></i></div>
+                        <h3 data-i18n="p4_name">الورق المعاد تدويره</h3>
+                        <p data-i18n="p4_desc">ورق مئة بالمئة من مواد مستهلكة معاد تدويرها، مثالي للطباعة والاستخدامات المكتبية.</p>
+                        <div class="card-specs">
+                            <span><i class="fa-solid fa-recycle"></i> <span data-i18n="p4_spec1">100% معاد تدويره</span></span>
+                            <span><i class="fa-solid fa-certificate"></i> <span data-i18n="p4_spec2">FSC معتمد</span></span>
+                        </div>
+                        <button class="btn btn-secondary quote-btn" data-i18n="btn_quote">طلب سعر</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="specialty" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&auto=format&fit=crop&q=80" alt="Water-Resistant Paper">
+                        <div class="card-badge badge-gold" data-i18n="badge_new">جديد</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-droplet"></i></div>
+                        <h3 data-i18n="p5_name">ورق مقاوم للماء</h3>
+                        <p data-i18n="p5_desc">ورق صناعي خاص بطبقة حماية ضد الرطوبة والمياه، للاستخدامات الخارجية والغذائية.</p>
+                        <div class="card-specs">
+                            <span><i class="fa-solid fa-tint-slash"></i> <span data-i18n="p5_spec1">مقاومة عالية</span></span>
+                            <span><i class="fa-solid fa-utensils"></i> <span data-i18n="p5_spec2">آمن غذائياً</span></span>
+                        </div>
+                        <button class="btn btn-secondary quote-btn" data-i18n="btn_quote">طلب سعر</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="specialty" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1562564055-71e051d33c19?w=600&auto=format&fit=crop&q=80" alt="Premium Printing Paper">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-print"></i></div>
+                        <h3 data-i18n="p6_name">ورق الطباعة الفاخر</h3>
+                        <p data-i18n="p6_desc">ورق طباعة عالي الوضوح بأوزان مختلفة، مناسب لكتالوجات الأعمال والمطبوعات الفاخرة.</p>
+                        <div class="card-specs">
+                            <span><i class="fa-solid fa-eye"></i> <span data-i18n="p6_spec1">ألوان حية</span></span>
+                            <span><i class="fa-solid fa-layer-group"></i> <span data-i18n="p6_spec2">90-350 جم</span></span>
+                        </div>
+                        <button class="btn btn-secondary quote-btn" data-i18n="btn_quote">طلب سعر</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section bg-dark-pattern">
+        <div class="container">
+            <div class="section-title light-title" data-aos="fade-up">
+                <span class="section-tag light-tag" data-i18n="feat_tag">لماذا نحن</span>
+                <h2 data-i18n="feat_title">ما يميزنا عن غيرنا</h2>
+                <div class="underline underline-gold"></div>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3 data-i18n="feat1_title">جودة عالمية</h3>
+                    <p data-i18n="feat1_desc">رقابة صارمة على الجودة وفق معايير ISO، مع اختبارات معملية لكل دفعة إنتاج.</p>
+                </div>
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <h3 data-i18n="feat2_title">مسؤولية بيئية</h3>
+                    <p data-i18n="feat2_desc">ملتزمون بالاستدامة من خلال إعادة التدوير والتشجير وتقليل البصمة الكربونية.</p>
+                </div>
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h3 data-i18n="feat3_title">توصيل سريع</h3>
+                    <p data-i18n="feat3_desc">شبكة لوجستية متكاملة تضمن وصول طلباتك في الوقت المحدد داخل وخارج البلاد.</p>
+                </div>
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon"><i class="fa-solid fa-ruler-combined"></i></div>
+                    <h3 data-i18n="feat4_title">مقاسات مخصصة</h3>
+                    <p data-i18n="feat4_desc">تصنيع وفق احتياجاتك تماماً، بأي وزن أو مقاس أو مواصفة تريدها.</p>
+                </div>
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon"><i class="fa-solid fa-handshake"></i></div>
+                    <h3 data-i18n="feat5_title">عقود طويلة الأمد</h3>
+                    <p data-i18n="feat5_desc">نبني شراكات استراتيجية حقيقية مع عملائنا بأسعار تنافسية وخدمات مميزة.</p>
+                </div>
+                <div class="feature-item" data-aos="fade-up" data-aos-delay="600">
+                    <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3 data-i18n="feat6_title">دعم فني ٢٤/٧</h3>
+                    <p data-i18n="feat6_desc">فريق متخصص متاح على مدار الساعة لدعمك ومساعدتك في اختيار المنتج المناسب.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Production Process Section -->
+    <section id="process" class="section bg-light">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="section-tag" data-i18n="proc_tag">كيف نعمل</span>
+                <h2 data-i18n="proc_title">عملية الإنتاج لدينا</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle" data-i18n="proc_subtitle">من المادة الخام إلى يدك، كل خطوة بدقة واحترافية</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-number" data-i18n="step1_num">١</div>
+                    <div class="step-icon"><i class="fa-solid fa-tree"></i></div>
+                    <h3 data-i18n="step1_title">مواد خام مستدامة</h3>
+                    <p data-i18n="step1_desc">نحصل على الخشب والمواد الأولية من مصادر معتمدة ومراعية للبيئة</p>
+                </div>
+                <div class="process-arrow">&#8592;</div>
+                <div class="process-step" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-number" data-i18n="step2_num">٢</div>
+                    <div class="step-icon"><i class="fa-solid fa-cogs"></i></div>
+                    <h3 data-i18n="step2_title">التصنيع والمعالجة</h3>
+                    <p data-i18n="step2_desc">معدات أوروبية متطورة لتحويل المواد الخام إلى ورق بمواصفات عالية</p>
+                </div>
+                <div class="process-arrow">&#8592;</div>
+                <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-number" data-i18n="step3_num">٣</div>
+                    <div class="step-icon"><i class="fa-solid fa-microscope"></i></div>
+                    <h3 data-i18n="step3_title">مراقبة الجودة</h3>
+                    <p data-i18n="step3_desc">اختبارات معملية دقيقة للوزن والمتانة والمطابقة للمواصفات القياسية</p>
+                </div>
+                <div class="process-arrow">&#8592;</div>
+                <div class="process-step" data-aos="fade-up" data-aos-delay="400">
+                    <div class="step-number" data-i18n="step4_num">٤</div>
+                    <div class="step-icon"><i class="fa-solid fa-box"></i></div>
+                    <h3 data-i18n="step4_title">التعبئة والشحن</h3>
+                    <p data-i18n="step4_desc">تعبئة آمنة وشحن موثوق إلى أي وجهة داخل المنطقة وخارجها</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="section stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-icon"><i class="fa-solid fa-factory"></i></div>
+                    <div class="stat-number" data-target="50000">٠</div>
+                    <div class="stat-unit" data-i18n="stat1_unit">طن/سنة</div>
+                    <div class="stat-label" data-i18n="stat1_label">طاقة إنتاجية</div>
+                </div>
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                    <div class="stat-number" data-target="500">٠</div>
+                    <div class="stat-unit">+</div>
+                    <div class="stat-label" data-i18n="stat2_label">عميل حول العالم</div>
+                </div>
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-icon"><i class="fa-solid fa-globe"></i></div>
+                    <div class="stat-number" data-target="30">٠</div>
+                    <div class="stat-unit" data-i18n="stat3_unit">دولة</div>
+                    <div class="stat-label" data-i18n="stat3_label">نصدر إليها</div>
+                </div>
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="stat-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                    <div class="stat-number" data-target="20">٠</div>
+                    <div class="stat-unit" data-i18n="stat4_unit">سنة</div>
+                    <div class="stat-label" data-i18n="stat4_label">من الخبرة الصناعية</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section certs-section bg-light">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="section-tag" data-i18n="cert_tag">اعتماداتنا</span>
+                <h2 data-i18n="cert_title">شهادات الجودة والاعتماد</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="certs-grid" data-aos="fade-up" data-aos-delay="100">
+                <div class="cert-item">
+                    <i class="fa-solid fa-certificate"></i>
+                    <span>ISO 9001:2015</span>
+                    <small data-i18n="cert1">إدارة الجودة</small>
+                </div>
+                <div class="cert-item">
+                    <i class="fa-solid fa-leaf"></i>
+                    <span>FSC</span>
+                    <small data-i18n="cert2">إدارة الغابات</small>
+                </div>
+                <div class="cert-item">
+                    <i class="fa-solid fa-shield-alt"></i>
+                    <span>ISO 14001</span>
+                    <small data-i18n="cert3">الإدارة البيئية</small>
+                </div>
+                <div class="cert-item">
+                    <i class="fa-solid fa-recycle"></i>
+                    <span>PEFC</span>
+                    <small data-i18n="cert4">إعادة التدوير</small>
+                </div>
+                <div class="cert-item">
+                    <i class="fa-solid fa-utensils"></i>
+                    <span>FDA</span>
+                    <small data-i18n="cert5">الأمان الغذائي</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-flex">
+                <div class="about-content" data-aos="fade-right">
+                    <span class="section-tag" data-i18n="about_tag">من نحن</span>
+                    <h2 data-i18n="about_title">قصة وَرق الصناعة</h2>
+                    <div class="underline" style="margin: 0.5rem 0 1.5rem 0;"></div>
+                    <p data-i18n="about_p1">منذ عام ٢٠٠١، نبني في وَرق الصناعة إرثاً راسخاً في صناعة الورق الصناعي. بدأنا بمصنع متواضع وتوسعنا لنصبح من أكبر موردي الورق الصناعي في المنطقة العربية.</p>
+                    <p data-i18n="about_p2">نؤمن بأن الجودة والاستدامة ليستا خيارين متعارضين، بل شريكان في كل لفة ورق نصنعها. هدفنا دائماً أن يكون كل عميل شريكاً حقيقياً في رحلة النمو.</p>
+                    <div class="about-values">
+                        <div class="value-item">
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span data-i18n="val1">نزاهة تامة في التعامل</span>
+                        </div>
+                        <div class="value-item">
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span data-i18n="val2">التزام بالمواعيد والتسليم</span>
+                        </div>
+                        <div class="value-item">
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span data-i18n="val3">ابتكار مستمر في المنتجات</span>
+                        </div>
+                        <div class="value-item">
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span data-i18n="val4">مسؤولية بيئية واجتماعية</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary" style="margin-top: 1.5rem;" data-i18n="about_cta">تواصل معنا الآن</a>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <div class="about-img-real">
+                        <img src="https://images.unsplash.com/photo-1565793979566-b87fc21d97d7?w=800&auto=format&fit=crop&q=80" alt="Industrial Paper Factory">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-contact">
+        <div class="container">
+            <div class="section-title light-title" data-aos="fade-up">
+                <span class="section-tag light-tag" data-i18n="contact_tag">تواصل معنا</span>
+                <h2 data-i18n="contact_title">نحن هنا لخدمتك</h2>
+                <div class="underline underline-gold"></div>
+                <p data-i18n="contact_subtitle">اتصل بنا لمناقشة احتياجاتك والحصول على أفضل الأسعار</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4 data-i18n="info_addr_title">عنواننا</h4>
+                            <p data-i18n="info_addr">المنطقة الصناعية، المجمع الصناعي رقم ١٢، المدينة الصناعية</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4 data-i18n="info_phone_title">هاتف</h4>
+                            <p>+20 100 123 4567</p>
+                            <p>+20 112 987 6543</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4 data-i18n="info_email_title">البريد الإلكتروني</h4>
+                            <p>sales@waraqalsanaaa.com</p>
+                            <p>info@waraqalsanaaa.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div>
+                            <h4 data-i18n="info_hours_title">ساعات العمل</h4>
+                            <p data-i18n="info_hours1">السبت – الخميس: ٨ صباحاً – ٦ مساءً</p>
+                            <p data-i18n="info_hours2">الجمعة: مغلق</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-card" data-aos="fade-left">
+                    <form id="contactForm" class="contact-form">
+                        <h3 data-i18n="form_title">أرسل لنا رسالة</h3>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" id="name" data-i18n-placeholder="form_name" placeholder="اسمك الكامل" required>
+                            </div>
+                            <div class="input-group">
+                                <i class="fa-solid fa-phone"></i>
+                                <input type="tel" id="phone" data-i18n-placeholder="form_phone" placeholder="رقم الهاتف">
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" id="email" data-i18n-placeholder="form_email" placeholder="بريدك الإلكتروني" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fa-solid fa-box"></i>
+                            <select id="product-interest">
+                                <option value="" data-i18n="form_select_default">اختر المنتج المطلوب</option>
+                                <option data-i18n="p1_name">لفات ورق الكرافت</option>
+                                <option data-i18n="p2_name">صفائح الكرتون المضلع</option>
+                                <option data-i18n="p3_name">ورق التغليف والحشو</option>
+                                <option data-i18n="p4_name">الورق المعاد تدويره</option>
+                                <option data-i18n="p5_name">ورق مقاوم للماء</option>
+                                <option data-i18n="p6_name">ورق الطباعة الفاخر</option>
+                                <option data-i18n="form_select_custom">منتج خاص</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <i class="fa-solid fa-message"></i>
+                            <textarea id="message" rows="4" data-i18n-placeholder="form_msg" placeholder="تفاصيل طلبك أو استفسارك..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span data-i18n="form_submit">إرسال الرسالة</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Dashboard Section -->
+    <section id="admin" class="section bg-light">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="section-tag" data-i18n="admin_tag">الإدارة الداخلية</span>
+                <h2 data-i18n="admin_title">لوحة إدارة الشركة</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle" data-i18n="admin_subtitle">إدارة المنتجات وتسجيل حضور الموظفين</p>
+            </div>
+
+            <!-- Admin Stats -->
+            <div class="admin-stats-grid" data-aos="fade-up">
+                <div class="admin-stat-card">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                    <div class="admin-stat-num" id="totalProducts">0</div>
+                    <div class="admin-stat-label" data-i18n="admin_stat1">إجمالي المنتجات</div>
+                </div>
+                <div class="admin-stat-card">
+                    <i class="fa-solid fa-users"></i>
+                    <div class="admin-stat-num" id="totalEmployees">0</div>
+                    <div class="admin-stat-label" data-i18n="admin_stat2">الموظفون</div>
+                </div>
+                <div class="admin-stat-card">
+                    <i class="fa-solid fa-user-check"></i>
+                    <div class="admin-stat-num" id="todayPresent">0</div>
+                    <div class="admin-stat-label" data-i18n="admin_stat3">حاضرون اليوم</div>
+                </div>
+                <div class="admin-stat-card">
+                    <i class="fa-solid fa-calendar-day"></i>
+                    <div class="admin-stat-num" id="todayDate" style="font-size:14px;font-weight:600;"></div>
+                    <div class="admin-stat-label" data-i18n="admin_stat4">تاريخ اليوم</div>
+                </div>
+            </div>
+
+            <!-- Admin Tabs -->
+            <div class="admin-tabs" data-aos="fade-up">
+                <button class="admin-tab active" onclick="adminTab('products')">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                    <span data-i18n="admin_tab1">المنتجات</span>
+                </button>
+                <button class="admin-tab" onclick="adminTab('employees')">
+                    <i class="fa-solid fa-users"></i>
+                    <span data-i18n="admin_tab2">الموظفون</span>
+                </button>
+                <button class="admin-tab" onclick="adminTab('attendance')">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span data-i18n="admin_tab3">الحضور</span>
+                </button>
+            </div>
+
+            <!-- Products Panel -->
+            <div id="admin-panel-products" class="admin-panel active" data-aos="fade-up">
+                <div class="admin-card">
+                    <h3 class="admin-card-title"><i class="fa-solid fa-plus"></i> <span data-i18n="admin_add_product">إضافة منتج جديد</span></h3>
+                    <div class="admin-form-grid">
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_pname">اسم المنتج</label>
+                            <input type="text" id="ap-name" data-i18n-placeholder="admin_pname_ph">
+                        </div>
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_pcat">التصنيف</label>
+                            <select id="ap-cat">
+                                <option value="kraft" data-i18n="filter_kraft">كرافت</option>
+                                <option value="packaging" data-i18n="filter_packaging">تغليف</option>
+                                <option value="recycled" data-i18n="filter_recycled">معاد تدويره</option>
+                                <option value="specialty" data-i18n="filter_specialty">خاص</option>
+                            </select>
+                        </div>
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_pspec">المواصفة / الوزن</label>
+                            <input type="text" id="ap-spec" data-i18n-placeholder="admin_pspec_ph">
+                        </div>
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_pprice">السعر (جنيه/طن)</label>
+                            <input type="number" id="ap-price" placeholder="0">
+                        </div>
+                    </div>
+                    <div class="admin-input-group" style="margin-top:10px">
+                        <label data-i18n="admin_pdesc">الوصف</label>
+                        <textarea id="ap-desc" rows="3" data-i18n-placeholder="admin_pdesc_ph"></textarea>
+                    </div>
+                    <button class="admin-btn-primary" onclick="adminAddProduct()">
+                        <i class="fa-solid fa-floppy-disk"></i>
+                        <span data-i18n="admin_save">حفظ المنتج</span>
+                    </button>
+                </div>
+
+                <div class="admin-card">
+                    <h3 class="admin-card-title"><i class="fa-solid fa-list"></i> <span data-i18n="admin_prod_list">قائمة المنتجات</span></h3>
+                    <input type="text" class="admin-search" id="ap-search" data-i18n-placeholder="admin_search_prod" oninput="adminRenderProducts()">
+                    <div id="admin-product-table" class="admin-table-wrap"></div>
+                </div>
+            </div>
+
+            <!-- Employees Panel -->
+            <div id="admin-panel-employees" class="admin-panel">
+                <div class="admin-card">
+                    <h3 class="admin-card-title"><i class="fa-solid fa-user-plus"></i> <span data-i18n="admin_add_emp">إضافة موظف</span></h3>
+                    <div class="admin-form-grid">
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_ename">الاسم الكامل</label>
+                            <input type="text" id="ae-name" data-i18n-placeholder="admin_ename_ph">
+                        </div>
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_erole">الوظيفة</label>
+                            <input type="text" id="ae-role" data-i18n-placeholder="admin_erole_ph">
+                        </div>
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_edept">القسم</label>
+                            <select id="ae-dept">
+                                <option data-i18n="dept1">الإنتاج</option>
+                                <option data-i18n="dept2">المبيعات</option>
+                                <option data-i18n="dept3">الجودة</option>
+                                <option data-i18n="dept4">اللوجستيات</option>
+                                <option data-i18n="dept5">الإدارة</option>
+                            </select>
+                        </div>
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_ephone">رقم الهاتف</label>
+                            <input type="tel" id="ae-phone" placeholder="+20 1xx xxx xxxx">
+                        </div>
+                    </div>
+                    <button class="admin-btn-primary" onclick="adminAddEmployee()">
+                        <i class="fa-solid fa-floppy-disk"></i>
+                        <span data-i18n="admin_save_emp">حفظ الموظف</span>
+                    </button>
+                </div>
+
+                <div class="admin-card">
+                    <h3 class="admin-card-title"><i class="fa-solid fa-users"></i> <span data-i18n="admin_emp_list">سجل الموظفين</span></h3>
+                    <input type="text" class="admin-search" id="ae-search" data-i18n-placeholder="admin_search_emp" oninput="adminRenderEmployees()">
+                    <div id="admin-employee-table" class="admin-table-wrap"></div>
+                </div>
+            </div>
+
+            <!-- Attendance Panel -->
+            <div id="admin-panel-attendance" class="admin-panel">
+                <div class="admin-card">
+                    <h3 class="admin-card-title"><i class="fa-solid fa-calendar-check"></i> <span data-i18n="admin_reg_att">تسجيل الحضور</span></h3>
+                    <div class="admin-form-grid">
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_att_emp">الموظف</label>
+                            <select id="aa-emp"><option value="" data-i18n="admin_select_emp">اختر موظف...</option></select>
+                        </div>
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_att_date">التاريخ</label>
+                            <input type="date" id="aa-date">
+                        </div>
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_att_status">الحالة</label>
+                            <select id="aa-status">
+                                <option value="present" data-i18n="att_present">حاضر</option>
+                                <option value="absent" data-i18n="att_absent">غائب</option>
+                                <option value="late" data-i18n="att_late">متأخر</option>
+                            </select>
+                        </div>
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_att_time">وقت الوصول</label>
+                            <input type="time" id="aa-time">
+                        </div>
+                    </div>
+                    <div class="admin-input-group" style="margin-top:10px">
+                        <label data-i18n="admin_att_notes">ملاحظات</label>
+                        <input type="text" id="aa-notes" data-i18n-placeholder="admin_att_notes_ph">
+                    </div>
+                    <button class="admin-btn-primary" onclick="adminAddAttendance()">
+                        <i class="fa-solid fa-floppy-disk"></i>
+                        <span data-i18n="admin_save_att">تسجيل الحضور</span>
+                    </button>
+                </div>
+
+                <div class="admin-card">
+                    <h3 class="admin-card-title"><i class="fa-solid fa-table-list"></i> <span data-i18n="admin_att_list">سجل الحضور</span></h3>
+                    <div class="admin-form-grid" style="margin-bottom:12px">
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_filter_emp">فلتر بالموظف</label>
+                            <select id="att-filter-emp" onchange="adminRenderAttendance()"><option value="" data-i18n="filter_all">الكل</option></select>
+                        </div>
+                        <div class="admin-input-group">
+                            <label data-i18n="admin_filter_status">فلتر بالحالة</label>
+                            <select id="att-filter-status" onchange="adminRenderAttendance()">
+                                <option value="" data-i18n="filter_all">الكل</option>
+                                <option value="present" data-i18n="att_present">حاضر</option>
+                                <option value="absent" data-i18n="att_absent">غائب</option>
+                                <option value="late" data-i18n="att_late">متأخر</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div id="admin-attendance-table" class="admin-table-wrap"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Admin Toast -->
+    <div id="adminToast" class="admin-toast"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <h3><i class="fa-solid fa-industry"></i> <span data-i18n="logo_text">وَرق الصناعة</span></h3>
+                    <p data-i18n="footer_desc">رواد في تصنيع وتوريد الورق الصناعي بجودة عالمية ومسؤولية بيئية منذ ٢٠٠١.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_quick">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home"><i class="fa-solid fa-angle-left footer-arrow"></i> <span data-i18n="nav_home">الرئيسية</span></a></li>
+                        <li><a href="#products"><i class="fa-solid fa-angle-left footer-arrow"></i> <span data-i18n="nav_products">منتجاتنا</span></a></li>
+                        <li><a href="#features"><i class="fa-solid fa-angle-left footer-arrow"></i> <span data-i18n="nav_features">مميزاتنا</span></a></li>
+                        <li><a href="#process"><i class="fa-solid fa-angle-left footer-arrow"></i> <span data-i18n="nav_process">عملية الإنتاج</span></a></li>
+                        <li><a href="#about"><i class="fa-solid fa-angle-left footer-arrow"></i> <span data-i18n="nav_about">عن الشركة</span></a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_products">منتجاتنا</h4>
+                    <ul>
+                        <li><a href="#products"><i class="fa-solid fa-angle-left footer-arrow"></i> <span data-i18n="fp1">لفات الكرافت</span></a></li>
+                        <li><a href="#products"><i class="fa-solid fa-angle-left footer-arrow"></i> <span data-i18n="fp2">الكرتون المضلع</span></a></li>
+                        <li><a href="#products"><i class="fa-solid fa-angle-left footer-arrow"></i> <span data-i18n="fp3">ورق التغليف</span></a></li>
+                        <li><a href="#products"><i class="fa-solid fa-angle-left footer-arrow"></i> <span data-i18n="fp4">الورق المعاد تدويره</span></a></li>
+                        <li><a href="#products"><i class="fa-solid fa-angle-left footer-arrow"></i> <span data-i18n="fp5">منتجات خاصة</span></a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_contact">معلومات التواصل</h4>
+                    <p><i class="fa-solid fa-location-dot"></i> <span data-i18n="footer_addr">المنطقة الصناعية، المجمع ١٢</span></p>
+                    <p><i class="fa-solid fa-phone"></i> +20 100 123 4567</p>
+                    <p><i class="fa-solid fa-envelope"></i> sales@waraqalsanaaa.com</p>
+                    <p><i class="fa-brands fa-whatsapp"></i> +20 112 987 6543</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_copy">جميع الحقوق محفوظة &copy; ٢٠٢٦ وَرق الصناعة</p>
+                <p data-i18n="footer_made">صُنع بـ ❤ لخدمة صناعة الورق العربية</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quote Modal -->
+    <div id="quoteModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <i class="fa-solid fa-file-invoice"></i>
+                <h2 data-i18n="modal_title">طلب عرض سعر</h2>
+            </div>
+            <form id="quoteForm">
+                <div class="input-group">
+                    <i class="fa-solid fa-box"></i>
+                    <input type="text" id="quoteProduct" readonly value="">
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-building"></i>
+                    <input type="text" data-i18n-placeholder="modal_company" placeholder="اسم الشركة" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" data-i18n-placeholder="modal_email" placeholder="البريد الإلكتروني" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="tel" data-i18n-placeholder="modal_phone" placeholder="رقم الهاتف" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-hashtag"></i>
+                    <input type="number" data-i18n-placeholder="modal_qty" placeholder="الكمية المطلوبة (طن)" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-ruler"></i>
+                    <input type="text" data-i18n-placeholder="modal_specs" placeholder="المقاس أو المواصفات المطلوبة">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">
+                    <span data-i18n="modal_submit">إرسال الطلب</span>
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
